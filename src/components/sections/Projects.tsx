@@ -146,6 +146,15 @@ const Projects: React.FC<ProjectsProps> = ({ setActiveSection }) => {
       linkedinLink: 'https://www.linkedin.com/in/syeda-qurrat/',
       details: 'Developed an AI Chatbot that interacts intelligently using the OpenAI SDK and Gemini API. Integrated Chainlit to provide a smooth conversational UI experience.'
     },
+    {
+      title: 'Resume-builder',
+      description: 'Responsive and pixel-perfect clone of the official Governor Sindh website.',
+      image: '/images/resume-builder.png',
+      tags: ['Next.js', 'Tailwind CSS'],
+      liveLink: 'https://milestone-4-resume-builder.vercel.app/',
+      linkedinLink: '#',
+      details: 'Dynamic Field Management: Easily add and remove form fields as needed. This functionality is perfect for applications requiring variable amounts of data input. Smooth Animations: Fields are displayed or hidden using a slide-down or slide-up effect, making the user interface more engaging and intuitive.'
+    },
   ];
 
   const containerVariants = {

@@ -45,7 +45,7 @@ const Projects: React.FC<ProjectsProps> = ({ setActiveSection }) => {
       description: 'An exploration into Embodied AI, focusing on the integration of Large Language Models (LLMs) with robotics hardware like NVIDIA Jetson and ROS 2.',
       image: '/images/Physical_AI_&_Humanoid_Robotics.png',
       tags: ['Next.js', 'Tailwind CSS', 'ROS 2'],
-      liveLink: 'https://my-hackathon-book.vercel.app/',
+      liveLink: '#',
       linkedinLink: 'https://www.linkedin.com/posts/syeda-qurrat-ul-ain-190992345_hackathon-artificialintelligence-fastapi-ugcPost-7407412903538135040-F4Sq',
       details: 'This project serves as a comprehensive guide for bridging digital AI with physical hardware. Key features include:\n\n' +
         '• **NVIDIA Ecosystem:** Utilizing Jetson Orin for edge computing.\n' +
@@ -57,7 +57,7 @@ const Projects: React.FC<ProjectsProps> = ({ setActiveSection }) => {
       description: 'A specialized web application developed during GIAIC Hackathon 0, focusing on high-performance UI/UX.',
       image: '/images/Task_flow.png',
       tags: ['Next.js', 'Tailwind CSS', 'TypeScript'],
-      liveLink: 'https://todo-fullstack-main-frontend.vercel.app/',
+      liveLink: '#',
       linkedinLink: 'https://www.linkedin.com/feed/update/urn:li:activity:7443360210347364353/',
       details: 'Hackathon 0 was a crucial milestone. This project involved:\n\n' +
         '• **Milestone Based Development:** Completed all phases within strict deadlines.\n' +
@@ -69,7 +69,7 @@ const Projects: React.FC<ProjectsProps> = ({ setActiveSection }) => {
       description: 'A sophisticated Full-stack E-commerce platform for high-end fashion, featuring a modern shopping experience and seamless user journey (Work in Progress).',
       image: '/images/heckto_image.png', // Jo screenshot aapne li ho
       tags: ['Next.js', 'Tailwind CSS','GSAP Animations' , 'Sanity', 'Full-stack'],
-      liveLink: 'https://e-commerce-website-orpin-xi.vercel.app/', 
+      liveLink: '#', 
       linkedinLink: '#',
       details: 'Hekto is a high-performance Full-stack Furniture website designed to provide a luxury shopping experience. \n\n' +
         '• Current Status: The project is actively under development, focusing on robust backend architecture and smooth frontend interactions.\n' +
@@ -97,7 +97,7 @@ const Projects: React.FC<ProjectsProps> = ({ setActiveSection }) => {
       description: 'A professional salon website featuring booking UI and service showcase built using Next.js.',
       image: '/images/salon.png',
       tags: ['Next.js', 'Tailwind CSS'],
-      liveLink: 'https://saon-website.vercel.app/',
+      liveLink: '#',
       linkedinLink: 'https://www.linkedin.com/posts/syeda-qurrat-ul-ain-190992345_sqsalon-frontenddevelopment-webdesign-activity-7300488297066172416',
       details: 'Elegant salon business platform with modern UI, service details, and a functional appointment booking interface.'
     },
@@ -115,7 +115,7 @@ const Projects: React.FC<ProjectsProps> = ({ setActiveSection }) => {
       description: 'Responsive and pixel-perfect clone of the official Governor Sindh website.',
       image: '/images/Governor-Sindh.png',
       tags: ['Next.js', 'Tailwind CSS'],
-      liveLink: 'https://governor-sindh-clone.vercel.app/',
+      liveLink: '#',
       linkedinLink: '#',
       details: 'Demonstrates layout precision and optimized responsiveness using modern frontend techniques.'
     },
@@ -124,7 +124,7 @@ const Projects: React.FC<ProjectsProps> = ({ setActiveSection }) => {
       description: 'Advanced virtual assistant Anna, designed to enhance AI-driven conversations and user interactions!',
       image: '/images/Anna.png',
       tags: ['React', 'SpeechRecognition', 'Automation'],
-      liveLink: 'https://anna-silk.vercel.app/',
+      liveLink: '#',
       linkedinLink: 'https://www.linkedin.com/posts/syeda-qurrat-ul-ain-190992345_ai-virtualassistant-reactjs-activity-7298365289946083328',
       details: 'A voice-activated assistant built with React. Anna provides animated, real-time smart responses to user queries.'
     },

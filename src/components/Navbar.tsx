@@ -73,7 +73,7 @@ const Navbar: React.FC<NavbarProps> = ({
       y: 0
     }
   };
-  return <motion.nav className={`fixed ${isMobile ? 'bottom-0 left-0 right-0 h-16 z-50' : 'top-0 right-0 h-screen w-20 z-50'} bg-gray-900 bg-opacity-90 backdrop-blur-sm`} initial="hidden" animate="visible" variants={navbarVariants}>
+  return <motion.nav className={`fixed ${isMobile ? 'bottom-0 left-0 right-0 h-16 z-[60]' : 'top-0 right-0 h-screen w-20 z-[60]'} bg-gray-900 bg-opacity-90 backdrop-blur-sm`} initial="hidden" animate="visible" variants={navbarVariants}>
       <motion.ul className={`flex ${isMobile ? 'flex-row justify-around items-center h-full' : 'flex-col items-center justify-center h-full gap-12'}`}>
         {navItems.map(item => <motion.li key={item.id} variants={itemVariants}>
             <button onClick={() => handleClick(item.id)} className={`relative flex flex-col items-center justify-center transition-all duration-300 ${activeSection === item.id ? 'text-cyan-400' : 'text-gray-400 hover:text-white'}`} aria-label={item.label}>

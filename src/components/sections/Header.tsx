@@ -18,7 +18,7 @@ const Header = () => {
 
   return (
     <motion.header
-      className={`fixed top-0 w-full z-50 transition-all duration-300 ${
+      className={`fixed top-0 w-full z-50 transition-all duration-300 md:pr-20 ${
         isScrolled
           ? "backdrop-blur-xl bg-gray-900/50 border-b border-cyan-400/20"
           : ""

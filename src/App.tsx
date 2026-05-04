@@ -14,7 +14,7 @@ export function App() {
   return <div className="bg-gradient-to-br from-gray-900 via-gray-800 to-black min-h-screen text-white overflow-x-hidden">
       <Navbar activeSection={activeSection} setActiveSection={setActiveSection} />
       <Header/>
-      <main className="pt-6 pb-20 md:pb-6 pr-0">
+      <main className="pt-6 pb-20 md:pb-6 pr-0 md:pr-20">
         <div id="home" className="min-h-screen">
           <Home setActiveSection={setActiveSection} />
         </div>

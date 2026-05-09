@@ -83,10 +83,12 @@ const Navbar: React.FC<NavbarProps> = ({
               </div>
               {isMobile && <span className="text-xs mt-1">{item.label}</span>}
               {!isMobile && activeSection === item.id && <motion.span initial={{
-            opacity: 0
+            opacity: 0,
+            x: 10
           }} animate={{
-            opacity: 1
-          }} className="absolute left-full ml-2 text-sm whitespace-nowrap bg-gray-800 px-2 py-1 rounded">
+            opacity: 1,
+            x: 0
+          }} className="absolute right-full mr-4 text-sm whitespace-nowrap bg-gray-900/80 backdrop-blur-md border border-gray-700 px-3 py-1 rounded-lg text-cyan-400 font-medium shadow-xl">
                   {item.label}
                 </motion.span>}
             </button>

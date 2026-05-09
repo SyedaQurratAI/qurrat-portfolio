@@ -9,9 +9,12 @@ import Projects from './components/sections/Projects';
 import Services from './components/sections/Services';
 import Contact from './components/sections/Contact';
 import Header from './components/sections/Header';
+import CustomCursor from './components/CustomCursor';
+
 export function App() {
   const [activeSection, setActiveSection] = useState('home');
-  return <div className="bg-gradient-to-br from-gray-900 via-gray-800 to-black min-h-screen text-white overflow-x-hidden">
+  return <div className="bg-gradient-to-br from-gray-900 via-gray-800 to-black min-h-screen text-white overflow-x-hidden relative">
+      <CustomCursor />
       <Navbar activeSection={activeSection} setActiveSection={setActiveSection} />
       <Header/>
       <main className="pt-6 pb-20 md:pb-6 pr-0 md:pr-20">

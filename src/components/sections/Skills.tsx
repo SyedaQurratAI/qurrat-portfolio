@@ -1,5 +1,6 @@
 import React, { useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
+import { Search, PenTool, Code2, Rocket } from 'lucide-react';
 
 interface SkillsProps {
   setActiveSection: (section: string) => void;
@@ -79,6 +80,13 @@ const Skills: React.FC<SkillsProps> = ({ setActiveSection }) => {
     }
   ];
 
+  const processSteps = [
+    { title: 'Research', icon: <Search size={24} />, desc: 'Market analysis & tech stack selection' },
+    { title: 'Design', icon: <PenTool size={24} />, desc: 'System architecture & UI/UX prototyping' },
+    { title: 'Development', icon: <Code2 size={24} />, desc: 'Clean, scalable & efficient coding' },
+    { title: 'Deployment', icon: <Rocket size={24} />, desc: 'Dockerizing & Cloud shipping' }
+  ];
+
   return (
     <div className="container mx-auto px-6 py-20" id="skills" ref={sectionRef}>
       <motion.div 
@@ -140,34 +148,58 @@ const Skills: React.FC<SkillsProps> = ({ setActiveSection }) => {
             transition={{ repeat: Infinity, duration: 8 }} 
           />
 
-          <h3 className="text-2xl md:text-3xl font-bold mb-10 text-center">
+          <h3 className="text-2xl md:text-3xl font-bold mb-10 text-center relative z-10">
             My <span className="text-cyan-400">Development</span> Process
           </h3>
           
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
-            {['Research', 'Design', 'Development', 'Deployment'].map((step, index) => (
-              <motion.div key={index} className="flex flex-col items-center text-center group" variants={itemVariants}>
-                <div className="w-16 h-16 rounded-2xl bg-gray-700/50 flex items-center justify-center mb-4 relative border border-gray-600 group-hover:border-cyan-400 transition-colors">
-                  <span className="text-cyan-400 text-2xl font-bold">
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-12 relative z-10">
+            {processSteps.map((step, index) => (
+              <motion.div key={index} className="flex flex-row md:flex-col items-center md:items-center gap-6 md:gap-4 group relative" variants={itemVariants}>
+                
+                {/* Connector Lines for Mobile (Vertical) */}
+                {index < 3 && (
+                  <div className="absolute left-[31px] top-[60px] w-[2px] h-[calc(100%+24px)] bg-gray-700 md:hidden">
+                    <motion.div 
+                      className="w-full bg-cyan-400" 
+                      initial={{ height: '0%' }} 
+                      whileInView={{ height: '100%' }} 
+                      viewport={{ once: true }} 
+                      transition={{ duration: 1, delay: index * 0.2 }} 
+                    />
+                  </div>
+                )}
+
+                {/* Step Circle with Icon */}
+                <div className="w-16 h-16 shrink-0 rounded-2xl bg-gray-900/80 flex items-center justify-center relative border border-gray-700 group-hover:border-cyan-400 transition-all duration-300 shadow-xl">
+                  <span className="absolute -top-3 -right-3 w-7 h-7 bg-gray-800 border border-gray-700 rounded-full flex items-center justify-center text-xs font-bold text-cyan-400">
                     0{index + 1}
                   </span>
-                  {/* Connecting Lines for Desktop */}
+                  <div className="text-cyan-400 group-hover:scale-110 transition-transform duration-300">
+                    {step.icon}
+                  </div>
+                  
+                  {/* Connector Lines for Desktop (Horizontal) */}
                   {index < 3 && (
-                    <div className="hidden md:block absolute top-1/2 left-[110%] w-[80%] h-[2px] bg-gray-700">
+                    <div className="hidden md:block absolute top-1/2 left-[110%] w-[100%] h-[2px] bg-gray-700">
                       <motion.div 
                         className="h-full bg-cyan-400" 
                         initial={{ width: '0%' }} 
                         whileInView={{ width: '100%' }} 
                         viewport={{ once: true }} 
-                        transition={{ duration: 1, delay: 0.5 + index * 0.2 }} 
+                        transition={{ duration: 1, delay: index * 0.2 }} 
                       />
                     </div>
                   )}
                 </div>
-                <h4 className="font-semibold text-lg text-gray-200">{step}</h4>
-                <p className="text-sm text-gray-400 mt-2">
-                  {index === 3 ? "Dockerizing & Cloud Shipping" : `Step ${index + 1} of the cycle`}
-                </p>
+
+                {/* Text Content */}
+                <div className="flex flex-col text-left md:text-center">
+                  <h4 className="font-bold text-lg text-white group-hover:text-cyan-400 transition-colors">{step.title}</h4>
+                  <p className="text-sm text-gray-400 mt-1 max-w-[200px]">
+                    {step.desc}
+                  </p>
+                </div>
+
               </motion.div>
             ))}
           </div>

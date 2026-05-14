@@ -4,6 +4,8 @@
 import { motion } from 'framer-motion';
 import { TypeAnimation } from 'react-type-animation';
 import { ArrowDownIcon } from 'lucide-react';
+import Magnetic from '../Magnetic';
+
 interface HomeProps {
   setActiveSection: (section: string) => void;
 }
@@ -91,30 +93,34 @@ const Home: React.FC<HomeProps> = ({
           architectures and elegant, high-performance web applications.
         </p>
         <div className="flex gap-4 pt-4">
-          <motion.button className="px-6 py-3 bg-cyan-500 text-black font-medium rounded-full hover:bg-cyan-400 transition-colors" whileHover={{
-            scale: 1.05
-          }} whileTap={{
-            scale: 0.95
-          }} onClick={() => {
-            setActiveSection('contact');
-            document.getElementById('contact')?.scrollIntoView({
-              behavior: 'smooth'
-            });
-          }}>
-            Hire Me
-          </motion.button>
-          <motion.button className="px-6 py-3 border border-cyan-400 text-cyan-400 font-medium rounded-full hover:bg-cyan-400/10 transition-colors" whileHover={{
-            scale: 1.05
-          }} whileTap={{
-            scale: 0.95
-          }} onClick={() => {
-            setActiveSection('projects');
-            document.getElementById('projects')?.scrollIntoView({
-              behavior: 'smooth'
-            });
-          }}>
-            See My Work
-          </motion.button>
+          <Magnetic>
+            <motion.button className="px-6 py-3 bg-cyan-500 text-black font-medium rounded-full hover:bg-cyan-400 transition-colors" whileHover={{
+              scale: 1.05
+            }} whileTap={{
+              scale: 0.95
+            }} onClick={() => {
+              setActiveSection('contact');
+              document.getElementById('contact')?.scrollIntoView({
+                behavior: 'smooth'
+              });
+            }}>
+              Hire Me
+            </motion.button>
+          </Magnetic>
+          <Magnetic>
+            <motion.button className="px-6 py-3 border border-cyan-400 text-cyan-400 font-medium rounded-full hover:bg-cyan-400/10 transition-colors" whileHover={{
+              scale: 1.05
+            }} whileTap={{
+              scale: 0.95
+            }} onClick={() => {
+              setActiveSection('projects');
+              document.getElementById('projects')?.scrollIntoView({
+                behavior: 'smooth'
+              });
+            }}>
+              See My Work
+            </motion.button>
+          </Magnetic>
         </div>
       </motion.div>
     </motion.div>

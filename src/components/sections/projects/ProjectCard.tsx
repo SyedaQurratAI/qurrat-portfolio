@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { ExternalLinkIcon, Linkedin, Github } from 'lucide-react';
 import { Project } from '../../../constants/projects';
+import Magnetic from '../../Magnetic';
 
 interface ProjectCardProps {
   project: Project;
@@ -54,28 +55,36 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project, onViewDetails }) => 
         </div>
 
         <div className="flex justify-between items-center">
-          <button
-            onClick={() => onViewDetails(project)}
-            className="text-cyan-400 text-sm font-medium hover:underline flex items-center gap-1 group/btn"
-          >
-            View Details
-            <span className="block transition-transform group-hover/btn:translate-x-1">→</span>
-          </button>
+          <Magnetic>
+            <button
+              onClick={() => onViewDetails(project)}
+              className="text-cyan-400 text-sm font-medium hover:underline flex items-center gap-1 group/btn"
+            >
+              View Details
+              <span className="block transition-transform group-hover/btn:translate-x-1">→</span>
+            </button>
+          </Magnetic>
           <div className="flex gap-3">
             {project.links.github && (
-              <a href={project.links.github} target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors">
-                <Github size={18} />
-              </a>
+              <Magnetic>
+                <a href={project.links.github} target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors">
+                  <Github size={18} />
+                </a>
+              </Magnetic>
             )}
             {project.links.linkedin && (
-              <a href={project.links.linkedin} target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors">
-                <Linkedin size={18} />
-              </a>
+              <Magnetic>
+                <a href={project.links.linkedin} target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors">
+                  <Linkedin size={18} />
+                </a>
+              </Magnetic>
             )}
             {project.links.live && (
-              <a href={project.links.live} target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors">
-                <ExternalLinkIcon size={18} />
-              </a>
+              <Magnetic>
+                <a href={project.links.live} target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors">
+                  <ExternalLinkIcon size={18} />
+                </a>
+              </Magnetic>
             )}
           </div>
         </div>
@@ -85,3 +94,4 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project, onViewDetails }) => 
 };
 
 export default ProjectCard;
+

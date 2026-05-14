@@ -31,6 +31,7 @@ const CustomCursor: React.FC = () => {
         target.tagName === 'BUTTON' || 
         target.closest('a') || 
         target.closest('button') ||
+        target.closest('.magnetic-container') ||
         target.classList.contains('cursor-pointer')
       ) {
         setIsHovering(true);

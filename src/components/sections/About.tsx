@@ -2,6 +2,7 @@
 // replace this line with:
 import React, { useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
+import Magnetic from '../Magnetic';
 
 interface AboutProps {
   setActiveSection: (section: string) => void;
@@ -117,15 +118,17 @@ const About: React.FC<AboutProps> = ({ setActiveSection }) => {
             developments in AI, contributing to open-source projects, or
             sharing my knowledge with the developer community.
           </p>
-          <motion.a
-            href="images/Syeda_Qurrat_CV(2).pdf" 
-            download="Syeda_Qurrat_CV(2).pdf" 
-            className="px-6 py-3 bg-gray-800 border border-cyan-400 text-cyan-400 font-medium rounded-full hover:bg-cyan-400/10 transition-colors mt-4 inline-block"
-            whileHover={{ scale: 1.05 }}
-            whileTap={{ scale: 0.95 }}
-          >
-            Download CV
-          </motion.a>
+          <Magnetic>
+            <motion.a
+              href="images/Syeda_Qurrat_CV(2).pdf" 
+              download="Syeda_Qurrat_CV(2).pdf" 
+              className="px-6 py-3 bg-gray-800 border border-cyan-400 text-cyan-400 font-medium rounded-full hover:bg-cyan-400/10 transition-colors mt-4 inline-block"
+              whileHover={{ scale: 1.05 }}
+              whileTap={{ scale: 0.95 }}
+            >
+              Download CV
+            </motion.a>
+          </Magnetic>
         </motion.div>
       </div>
     </motion.div>

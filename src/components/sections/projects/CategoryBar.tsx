@@ -8,6 +8,7 @@ import {
   Palette, 
   Terminal 
 } from 'lucide-react';
+import Magnetic from '../../Magnetic';
 
 interface CategoryBarProps {
   activeCategory: Category;
@@ -28,29 +29,30 @@ const CategoryBar: React.FC<CategoryBarProps> = ({ activeCategory, setActiveCate
       <div className="flex overflow-x-auto pb-4 scrollbar-hide -mx-6 px-6 md:mx-0 md:px-0 md:justify-center">
         <div className="flex space-x-2 md:space-x-3 bg-gray-900/40 p-1.5 rounded-2xl border border-gray-800/50 backdrop-blur-sm min-w-max">
           {CATEGORIES.map((category) => (
-            <button
-              key={category}
-              onClick={() => setActiveCategory(category)}
-              className={`px-4 md:px-6 py-2.5 rounded-xl text-sm font-medium transition-all duration-300 relative whitespace-nowrap flex items-center gap-2 ${
-                activeCategory === category
-                  ? 'text-white'
-                  : 'text-gray-400 hover:text-cyan-400/80 hover:bg-gray-800/50'
-              }`}
-            >
-              {activeCategory === category && (
-                <motion.div
-                  layoutId="activeCategory"
-                  className="absolute inset-0 bg-gradient-to-r from-cyan-500 to-blue-600 rounded-xl shadow-[0_0_20px_rgba(6,182,212,0.3)]"
-                  transition={{ type: 'spring', bounce: 0.2, duration: 0.6 }}
-                />
-              )}
-              <span className="relative z-10 block md:hidden">
-                {categoryIcons[category]}
-              </span>
-              <span className="relative z-10 hidden md:block">
-                {category}
-              </span>
-            </button>
+            <Magnetic key={category}>
+              <button
+                onClick={() => setActiveCategory(category)}
+                className={`px-4 md:px-6 py-2.5 rounded-xl text-sm font-medium transition-all duration-300 relative whitespace-nowrap flex items-center gap-2 ${
+                  activeCategory === category
+                    ? 'text-white'
+                    : 'text-gray-400 hover:text-cyan-400/80 hover:bg-gray-800/50'
+                }`}
+              >
+                {activeCategory === category && (
+                  <motion.div
+                    layoutId="activeCategory"
+                    className="absolute inset-0 bg-gradient-to-r from-cyan-600 to-cyan-500 rounded-xl shadow-[0_0_20px_rgba(6,182,212,0.3)]"
+                    transition={{ type: 'spring', bounce: 0.2, duration: 0.6 }}
+                  />
+                )}
+                <span className="relative z-10 block md:hidden">
+                  {categoryIcons[category]}
+                </span>
+                <span className="relative z-10 hidden md:block">
+                  {category}
+                </span>
+              </button>
+            </Magnetic>
           ))}
         </div>
       </div>
@@ -66,5 +68,6 @@ const CategoryBar: React.FC<CategoryBarProps> = ({ activeCategory, setActiveCate
     </div>
   );
 };
+
 
 export default CategoryBar;

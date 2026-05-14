@@ -9,6 +9,7 @@ import {
   CheckCircleIcon,
 } from "lucide-react";
 import emailjs from "@emailjs/browser";
+import Magnetic from "../Magnetic";
 
 interface ContactProps {
   setActiveSection: (section: string) => void;
@@ -283,38 +284,40 @@ const Contact: React.FC<ContactProps> = ({ setActiveSection }) => {
                 <div className="text-red-500 text-sm">{submitError}</div>
               )}
 
-              <motion.button
-                type="submit"
-                disabled={isSubmitting || submitSuccess}
-                className={`px-6 py-3 bg-cyan-500 text-black font-medium rounded-lg flex items-center justify-center gap-2 w-full hover:bg-cyan-400 transition ${
-                  isSubmitting || submitSuccess
-                    ? "opacity-70 cursor-not-allowed"
-                    : ""
-                }`}
-                whileHover={{
-                  scale: isSubmitting || submitSuccess ? 1 : 1.02,
-                }}
-                whileTap={{
-                  scale: isSubmitting || submitSuccess ? 1 : 0.98,
-                }}
-              >
-                {isSubmitting ? (
-                  <>
-                    <div className="w-5 h-5 border-2 border-black border-t-transparent rounded-full animate-spin"></div>
-                    Sending...
-                  </>
-                ) : submitSuccess ? (
-                  <>
-                    <CheckCircleIcon size={20} />
-                    Message Sent!
-                  </>
-                ) : (
-                  <>
-                    <SendIcon size={20} />
-                    Send Message
-                  </>
-                )}
-              </motion.button>
+              <Magnetic>
+                <motion.button
+                  type="submit"
+                  disabled={isSubmitting || submitSuccess}
+                  className={`px-6 py-3 bg-cyan-500 text-black font-medium rounded-lg flex items-center justify-center gap-2 w-full hover:bg-cyan-400 transition ${
+                    isSubmitting || submitSuccess
+                      ? "opacity-70 cursor-not-allowed"
+                      : ""
+                  }`}
+                  whileHover={{
+                    scale: isSubmitting || submitSuccess ? 1 : 1.02,
+                  }}
+                  whileTap={{
+                    scale: isSubmitting || submitSuccess ? 1 : 0.98,
+                  }}
+                >
+                  {isSubmitting ? (
+                    <>
+                      <div className="w-5 h-5 border-2 border-black border-t-transparent rounded-full animate-spin"></div>
+                      Sending...
+                    </>
+                  ) : submitSuccess ? (
+                    <>
+                      <CheckCircleIcon size={20} />
+                      Message Sent!
+                    </>
+                  ) : (
+                    <>
+                      <SendIcon size={20} />
+                      Send Message
+                    </>
+                  )}
+                </motion.button>
+              </Magnetic>
             </form>
 
             {submitSuccess && (

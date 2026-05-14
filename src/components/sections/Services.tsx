@@ -3,6 +3,7 @@
 import React, { useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
 import { CodeIcon, ServerIcon, BrainIcon } from 'lucide-react';
+import Magnetic from '../Magnetic';
 
 interface ServicesProps {
   setActiveSection: (section: string) => void;
@@ -153,18 +154,20 @@ const Services: React.FC<ServicesProps> = ({ setActiveSection }) => {
             specific requirement or need a custom solution, let's talk about how
             we can work together.
           </p>
-          <motion.button className="px-8 py-3 bg-cyan-500 text-black font-medium rounded-full hover:bg-cyan-400 transition-colors relative z-10" whileHover={{
-          scale: 1.05
-        }} whileTap={{
-          scale: 0.95
-        }} onClick={() => {
-          setActiveSection('contact');
-          document.getElementById('contact')?.scrollIntoView({
-            behavior: 'smooth'
-          });
-        }}>
-            Get in Touch
-          </motion.button>
+          <Magnetic>
+            <motion.button className="px-8 py-3 bg-cyan-500 text-black font-medium rounded-full hover:bg-cyan-400 transition-colors relative z-10 mx-auto" whileHover={{
+            scale: 1.05
+          }} whileTap={{
+            scale: 0.95
+          }} onClick={() => {
+            setActiveSection('contact');
+            document.getElementById('contact')?.scrollIntoView({
+              behavior: 'smooth'
+            });
+          }}>
+              Get in Touch
+            </motion.button>
+          </Magnetic>
         </motion.div>
       </motion.div>
     </div>;

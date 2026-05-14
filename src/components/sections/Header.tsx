@@ -2,6 +2,7 @@
 import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import { Linkedin, Instagram, Twitter, Youtube } from "lucide-react";
+import Magnetic from "../Magnetic";
 
 
 
@@ -46,41 +47,49 @@ const Header = () => {
 
         {/* ✅ Social Icons (right) */}
         <div className="flex items-center gap-5 md:gap-6">
-          <motion.a
-            href="https://www.linkedin.com/in/syeda-qurrat-ul-ain-190992345/"
-            target="_blank"
-            whileHover={{ scale: 1.2 }}
-            className="text-gray-300 hover:text-cyan-400 transition"
-          >
-            <Linkedin size={22} />
-          </motion.a>
+          <Magnetic>
+            <motion.a
+              href="https://www.linkedin.com/in/syeda-qurrat-ul-ain-190992345/"
+              target="_blank"
+              whileHover={{ scale: 1.2 }}
+              className="text-gray-300 hover:text-cyan-400 transition"
+            >
+              <Linkedin size={22} />
+            </motion.a>
+          </Magnetic>
 
-          <motion.a
-            href="https://www.instagram.com/qurratnafees/"
-            target="_blank"
-            whileHover={{ scale: 1.2 }}
-            className="text-gray-300 hover:text-cyan-400 transition"
-          >
-            <Instagram size={22} />
-          </motion.a>
+          <Magnetic>
+            <motion.a
+              href="https://www.instagram.com/qurratnafees/"
+              target="_blank"
+              whileHover={{ scale: 1.2 }}
+              className="text-gray-300 hover:text-cyan-400 transition"
+            >
+              <Instagram size={22} />
+            </motion.a>
+          </Magnetic>
 
-          <motion.a
-            href="https://www.twitter.com"
-            target="_blank"
-            whileHover={{ scale: 1.2 }}
-            className="text-gray-300 hover:text-cyan-400 transition"
-          >
-            <Twitter size={22} />
-          </motion.a>
+          <Magnetic>
+            <motion.a
+              href="https://www.twitter.com"
+              target="_blank"
+              whileHover={{ scale: 1.2 }}
+              className="text-gray-300 hover:text-cyan-400 transition"
+            >
+              <Twitter size={22} />
+            </motion.a>
+          </Magnetic>
 
-          <motion.a
-            href="https://www.youtube.com/@codewithSyedaQurrat"
-            target="_blank"
-            whileHover={{ scale: 1.2 }}
-            className="text-gray-300 hover:text-cyan-400 transition"
-          >
-            <Youtube size={22} />
-          </motion.a>
+          <Magnetic>
+            <motion.a
+              href="https://www.youtube.com/@codewithSyedaQurrat"
+              target="_blank"
+              whileHover={{ scale: 1.2 }}
+              className="text-gray-300 hover:text-cyan-400 transition"
+            >
+              <Youtube size={22} />
+            </motion.a>
+          </Magnetic>
         </div>
       </div>
     </motion.header>

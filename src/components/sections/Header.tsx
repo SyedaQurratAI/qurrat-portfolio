@@ -49,7 +49,7 @@ const Header = () => {
         <div className="flex items-center gap-5 md:gap-6">
           <Magnetic>
             <motion.a
-              href="https://www.linkedin.com/in/syeda-qurrat-ul-ain-190992345/"
+              href="https://www.linkedin.com/in/syedaqurratai/"
               target="_blank"
               whileHover={{ scale: 1.2 }}
               className="text-gray-300 hover:text-cyan-400 transition"
@@ -60,7 +60,7 @@ const Header = () => {
 
           <Magnetic>
             <motion.a
-              href="https://www.instagram.com/qurratnafees/"
+              href="https://www.instagram.com/syedaqurratai"
               target="_blank"
               whileHover={{ scale: 1.2 }}
               className="text-gray-300 hover:text-cyan-400 transition"
@@ -71,7 +71,7 @@ const Header = () => {
 
           <Magnetic>
             <motion.a
-              href="https://www.twitter.com"
+              href="https://x.com/SyedaQurratAI"
               target="_blank"
               whileHover={{ scale: 1.2 }}
               className="text-gray-300 hover:text-cyan-400 transition"
@@ -82,7 +82,7 @@ const Header = () => {
 
           <Magnetic>
             <motion.a
-              href="https://www.youtube.com/@codewithSyedaQurrat"
+              href="https://www.youtube.com/@SyedaQurratAI"
               target="_blank"
               whileHover={{ scale: 1.2 }}
               className="text-gray-300 hover:text-cyan-400 transition"

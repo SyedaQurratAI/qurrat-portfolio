@@ -120,7 +120,7 @@ const About: React.FC<AboutProps> = ({ setActiveSection }) => {
           </p>
           <Magnetic>
             <motion.a
-              href="images/Syeda_Qurrat_CV(2).pdf" 
+              href="images/Syeda_Qurrat-ul-Ain_CV.pdf" 
               download="Syeda_Qurrat_CV(2).pdf" 
               className="px-6 py-3 bg-gray-800 border border-cyan-400 text-cyan-400 font-medium rounded-full hover:bg-cyan-400/10 transition-colors mt-4 inline-block"
               whileHover={{ scale: 1.05 }}

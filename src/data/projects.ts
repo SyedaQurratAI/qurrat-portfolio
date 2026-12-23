@@ -3,145 +3,106 @@ import { Project } from '../constants/projects';
 export const PROJECTS_DATA: Project[] = [
   {
     id: '1',
-    title: 'Physical AI & Humanoid Robotics',
-    description: 'An exploration into Embodied AI, focusing on the integration of Large Language Models (LLMs) with robotics hardware like NVIDIA Jetson and ROS 2.',
+    title: 'BeautyCare Marketplace',
+    description: 'A live beauty marketplace where I work on fixes, security, search visibility and the mobile app side.',
+    image: 'https://beautycare.net.pk/og-image.jpg',
+    category: 'Client Work',
+    tags: ['Next.js', 'PHP', 'cPanel', 'Capacitor'],
+    links: {
+      live: 'https://beautycare.net.pk'
+    },
+    details: 'BeautyCare is a live marketplace for beauty products and services. My work there includes fixing bugs, checking security, improving search visibility and helping with the mobile app. It is real client work on a site that people use every day, so every change has to be careful and well tested.'
+  },
+  {
+    id: '2',
+    title: 'Rida Vohra Shopify Store',
+    description: 'Theme work, custom sections and product setup for the Rida Vohra Shopify store.',
+    image: 'https://ridavohra.com/cdn/shop/files/1.jpg?v=1792608802&width=1200',
+    category: 'Client Work',
+    tags: ['Shopify', 'Liquid', 'Theme Design'],
+    links: {
+      live: 'https://ridavohra.com/'
+    },
+    details: 'I worked on the Rida Vohra Shopify store for a paying client. The work included theme changes, custom Liquid sections, product setup and planning how payments should work. The goal was a store that looks good and is easy for the client to manage.'
+  },
+  {
+    id: '3',
+    title: 'Email and LinkedIn Monitoring Agent',
+    description: 'An agent that watches email and LinkedIn and sends WhatsApp alerts when something important comes in.',
+    image: '/images/monitoring-agent.svg',
+    category: 'AI Solutions',
+    tags: ['Python', 'AI Agent', 'WhatsApp'],
+    links: {},
+    details: 'Checking email and LinkedIn again and again wastes time. This agent watches both, picks out the updates that matter and sends a WhatsApp alert. It is a simple idea, but it saves real time every day.'
+  },
+  {
+    id: '4',
+    title: 'AI Proposal Generator',
+    description: 'A tool I am building to help freelancers write clear project proposals faster.',
+    image: '/images/proposal-generator.svg',
+    category: 'AI Solutions',
+    tags: ['Next.js', 'LLM API', 'TypeScript'],
+    links: {},
+    details: 'Writing proposals takes time, and most of them follow the same shape. I am building this tool with Next.js and an LLM API so a freelancer can start from a good draft instead of a blank page. It is still in progress.'
+  },
+  {
+    id: '5',
+    title: 'Physical AI and Humanoid Robotics',
+    description: 'A learning project about how language models can work with real robots and edge devices.',
     image: '/images/Physical_AI_&_Humanoid_Robotics.png',
     category: 'AI Solutions',
     tags: ['Next.js', 'Tailwind CSS', 'ROS 2'],
     links: {
-      live: '#',
       linkedin: 'https://www.linkedin.com/posts/syeda-qurrat-ul-ain-190992345_hackathon-artificialintelligence-fastapi-ugcPost-7407412903538135040-F4Sq'
     },
-    details: 'This project serves as a comprehensive guide for bridging digital AI with physical hardware. Key features include:\n\n• **NVIDIA Ecosystem:** Utilizing Jetson Orin for edge computing.\n• **Interactive UI:** Developed custom elements for controlling robotic functions.\n• **Performance:** Optimized for fast data handling and real-time inference.'
+    details: 'This project helped me learn how AI moves from a screen into the real world. I explored how language models can connect with robotics hardware like NVIDIA Jetson and ROS 2, and how the interface should feel for the person using it.'
   },
   {
-    id: '2',
-    title: 'Task Flow',
-    description: 'A specialized web application developed during GIAIC Hackathon 0, focusing on high-performance UI/UX.',
-    image: '/images/Task_flow.png',
-    category: 'Web Apps',
-    tags: ['Next.js', 'Tailwind CSS', 'TypeScript'],
-    links: {
-      live: '#',
-      linkedin: 'https://www.linkedin.com/feed/update/urn:li:activity:7443360210347364353/'
-    },
-    details: 'Hackathon 0 was a crucial milestone. This project involved:\n\n• **Milestone Based Development:** Completed all phases within strict deadlines.\n• **Responsive Design:** Pixel-perfect experience across all devices.\n• **State Management:** Handled complex UI states effectively.'
-  },
-  {
-    id: '3',
-    title: 'Hekto - Furniture website',
-    description: 'A sophisticated Full-stack E-commerce platform for high-end fashion, featuring a modern shopping experience and seamless user journey (Work in Progress).',
-    image: '/images/heckto_image.png',
-    category: 'Web Apps',
-    tags: ['Next.js', 'Tailwind CSS', 'GSAP Animations', 'Sanity', 'Full-stack'],
-    links: {
-      live: '#',
-      linkedin: '#'
-    },
-    details: 'Hekto is a high-performance Full-stack Furniture website designed to provide a luxury shopping experience.\n\n• Current Status: The project is actively under development, focusing on robust backend architecture and smooth frontend interactions.\n• **Tech Stack:** Built using Next.js for the frontend, sanity for secure data management.\n• **Core Features:** Implementing a dynamic product catalog, user authentication, and a responsive shopping cart.\n• **Planned Integrations:** Future updates will include a secure payment gateway (Stripe), order tracking system, and an AI-powered size recommendation engine.\n• **Design Philosophy:** Minimalist and premium aesthetic tailored for a high-end fashion audience.'
-  },
-  {
-    id: '4',
-    title: 'Ibrahim - Premium Clothing Store',
-    description: 'A sophisticated Full-stack E-commerce platform for high-end fashion, featuring a modern shopping experience and seamless user journey (Work in Progress).',
-    image: '/images/Ibrahim_website.png',
-    category: 'Web Apps',
-    tags: ['Next.js', 'Tailwind CSS', 'FastAPI', 'PostgreSQL', 'Full-stack'],
-    links: {
-      live: '#',
-      linkedin: '#'
-    },
-    details: 'Ibrahim is a high-performance Full-stack clothing brand website designed to provide a luxury shopping experience.\n\n• **Current Status:** The project is actively under development, focusing on robust backend architecture and smooth frontend interactions.\n• **Tech Stack:** Built using Next.js for the frontend, FastAPI for the backend API, and PostgreSQL for secure data management.\n• **Core Features:** Implementing a dynamic product catalog, user authentication, and a responsive shopping cart.\n• **Planned Integrations:** Future updates will include a secure payment gateway (Stripe), order tracking system, and an AI-powered size recommendation engine.\n• **Design Philosophy:** Minimalist and premium aesthetic tailored for a high-end fashion audience.'
-  },
-  {
-    id: '5',
+    id: '6',
     title: 'SQ Salon Website',
-    description: 'A professional salon website featuring booking UI and service showcase built using Next.js.',
+    description: 'A salon website with services, booking screens and a clean look that works well on phones.',
     image: '/images/salon.png',
     category: 'Web Apps',
     tags: ['Next.js', 'Tailwind CSS'],
     links: {
-      live: '#',
       linkedin: 'https://www.linkedin.com/posts/syeda-qurrat-ul-ain-190992345_sqsalon-frontenddevelopment-webdesign-activity-7300488297066172416'
     },
-    details: 'Elegant salon business platform with modern UI, service details, and a functional appointment booking interface.'
-  },
-  {
-    id: '6',
-    title: '3D Animated Portfolio',
-    description: 'Immersive portfolio using GSAP and Three.js showcasing smooth transitions and motion.',
-    image: '/images/3d_portfolio.png',
-    category: 'Web Apps',
-    tags: ['Next.js', 'GSAP', 'Three.js'],
-    links: {
-      live: '#',
-      linkedin: 'https://www.linkedin.com/posts/syeda-qurrat-ul-ain-190992345_ali-jawwad-ameen-alam-governor-sindh-initiative-activity-7365811898585440258'
-    },
-    details: 'Features advanced animations and 3D elements for a unique user experience.'
+    details: 'A simple and elegant website for a salon. It shows services clearly and includes booking screens that are easy to use on a phone.'
   },
   {
     id: '7',
-    title: 'Governor Sindh Clone',
-    description: 'Responsive and pixel-perfect clone of the official Governor Sindh website.',
-    image: '/images/Governor-Sindh.png',
-    category: 'UI/UX Clones',
-    tags: ['Next.js', 'Tailwind CSS'],
+    title: 'Personal AI Assistant',
+    description: 'A voice assistant called Anna that listens and replies in a friendly way.',
+    image: '/images/Anna.png',
+    category: 'AI Solutions',
+    tags: ['React', 'Speech', 'Automation'],
     links: {
-      live: '#',
-      linkedin: '#'
+      linkedin: 'https://www.linkedin.com/posts/syeda-qurrat-ul-ain-190992345_ai-virtualassistant-reactjs-activity-7298365289946083328'
     },
-    details: 'Demonstrates layout precision and optimized responsiveness using modern frontend techniques.'
+    details: 'Anna is a voice assistant built with React. She listens to spoken questions and replies with animated, real time responses. Building her taught me a lot about voice interfaces.'
   },
   {
     id: '8',
-    title: 'Personal AI Assistant',
-    description: 'Advanced virtual assistant Anna, designed to enhance AI-driven conversations and user interactions!',
-    image: '/images/Anna.png',
-    category: 'AI Solutions',
-    tags: ['React', 'SpeechRecognition', 'Automation'],
-    links: {
-      live: '#',
-      linkedin: 'https://www.linkedin.com/posts/syeda-qurrat-ul-ain-190992345_ai-virtualassistant-reactjs-activity-7298365289946083328'
-    },
-    details: 'A voice-activated assistant built with React. Anna provides animated, real-time smart responses to user queries.'
-  },
-  {
-    id: '9',
     title: 'Hand Gesture Recognition',
-    description: 'AI-powered gesture-controlled navigation system using OpenCV and Mediapipe.',
+    description: 'A Python project that reads hand movements so a person can control a screen without touching it.',
     image: '/images/hand_gesture.jpeg',
     category: 'AI Solutions',
     tags: ['Python', 'OpenCV', 'AI'],
     links: {
-      live: '#',
       linkedin: 'https://www.linkedin.com/posts/syeda-qurrat-ul-ain-190992345_ai-machinelearning-computervision-activity-7304883155092561922'
     },
-    details: 'Implemented a system that detects hand movements to enable hands-free interaction with websites.'
+    details: 'This project uses OpenCV and Mediapipe to follow hand movements. It lets a person interact with a website through gestures instead of a mouse or touch.'
   },
   {
-    id: '10',
-    title: 'AI Chatbot (Python + OpenAI SDK + Chainlit)',
-    description: 'An AI-powered conversational assistant built using Gemini Flash API, OpenAI SDK, and Chainlit for seamless interaction.',
-    image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1470&q=80',
-    category: 'AI Solutions',
-    tags: ['Python', 'Chainlit', 'OpenAI SDK', 'Gemini API'],
-    links: {
-      live: '#',
-      linkedin: 'https://www.linkedin.com/in/syeda-qurrat/'
-    },
-    details: 'Developed an AI Chatbot that interacts intelligently using the OpenAI SDK and Gemini API. Integrated Chainlit to provide a smooth conversational UI experience.'
-  },
-  {
-    id: '11',
-    title: 'Resume-builder',
-    description: 'Responsive and pixel-perfect clone of the official Governor Sindh website.',
+    id: '9',
+    title: 'Resume Builder',
+    description: 'A simple tool where people can add, remove and edit resume sections with smooth animations.',
     image: '/images/resume-builder.png',
     category: 'Web Apps',
     tags: ['Next.js', 'Tailwind CSS'],
     links: {
-      live: 'https://milestone-4-resume-builder.vercel.app/',
-      linkedin: '#'
+      live: 'https://milestone-4-resume-builder.vercel.app/'
     },
-    details: 'Dynamic Field Management: Easily add and remove form fields as needed. This functionality is perfect for applications requiring variable amounts of data input. Smooth Animations: Fields are displayed or hidden using a slide-down or slide-up effect, making the user interface more engaging and intuitive.'
+    details: 'This resume builder lets people add and remove sections as they need. Fields open and close with smooth animations, so the form stays simple even when the resume grows.'
   }
 ];

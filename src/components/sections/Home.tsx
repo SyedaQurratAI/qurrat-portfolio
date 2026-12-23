@@ -74,10 +74,10 @@ const Home: React.FC<HomeProps> = ({
         <div className="h-12 mt-4">
           <TypeAnimation
             sequence={[
-              'Anthropic Certified AI Expert', 1000,
-              'Full-Stack Developer', 1000,
-              '3D Immersive Solution Architect', 1000,
-              'FastAPI & Next.js Specialist', 1000
+              'AI Agent Developer', 1000,
+              'Full Stack Engineer', 1000,
+              'Anthropic MCP Certified', 1000,
+              'Next.js and Shopify Developer', 1000
             ]}
             wrapper="div"
             cursor={true}
@@ -87,10 +87,10 @@ const Home: React.FC<HomeProps> = ({
         </div>
 
         <p className="text-gray-400 max-w-lg leading-relaxed mt-6">
-          An Anthropic Certified in (MCP) Expert and GIAIC trained developer,
-          specializing in crafting premium 3D immersive experiences and
-          full-stack AI solutions. I bridge the gap between complex neural
-          architectures and elegant, high-performance web applications.
+          I help businesses save time with simple AI tools. I build agents
+          that watch important updates, send alerts and handle repeat work.
+          I also fix and improve websites and stores so they stay fast, safe
+          and easy to use.
         </p>
         <div className="flex gap-4 pt-4">
           <Magnetic>
@@ -104,7 +104,7 @@ const Home: React.FC<HomeProps> = ({
                 behavior: 'smooth'
               });
             }}>
-              Hire Me
+              Start a Project
             </motion.button>
           </Magnetic>
           <Magnetic>

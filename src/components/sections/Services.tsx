@@ -2,7 +2,7 @@
 // replace this line with:
 import React, { useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
-import { CodeIcon, ServerIcon, BrainIcon } from 'lucide-react';
+import { CodeIcon, BrainIcon } from 'lucide-react';
 import Magnetic from '../Magnetic';
 
 interface ServicesProps {
@@ -62,20 +62,15 @@ const Services: React.FC<ServicesProps> = ({ setActiveSection }) => {
     }
   };
   const services = [{
-    title: 'Web Development',
-    description: 'Creating responsive, user-friendly websites and web applications using modern frameworks and technologies.',
-    icon: <CodeIcon size={36} />,
-    features: ['Responsive design for all devices', 'Performance optimization', 'SEO-friendly structure', 'Modern UI/UX implementation']
-  }, {
-    title: 'Backend & API Integration',
-    description: 'Building robust backend systems and seamless API integrations to power your applications.',
-    icon: <ServerIcon size={36} />,
-    features: ['RESTful API development', 'Database design and optimization', 'Third-party API integration', 'Authentication and security']
-  }, {
-    title: 'AI Agent Solutions',
-    description: 'Integrating AI capabilities into applications to enhance functionality and user experience.',
+    title: 'AI Agents and Automation',
+    description: 'I build practical AI agents that watch your email and LinkedIn, send WhatsApp alerts and help with proposals and repeat tasks.',
     icon: <BrainIcon size={36} />,
-    features: ['Chatbot implementation', 'Data analysis and visualization', 'Natural language processing', 'AI-powered recommendations']
+    features: ['Email and LinkedIn monitoring', 'WhatsApp alerts', 'Proposal and document help', 'Chatbots that answer from your own data']
+  }, {
+    title: 'Website and Store Improvement',
+    description: 'I fix and improve Next.js websites and Shopify stores. I can also add AI features to the site you already have.',
+    icon: <CodeIcon size={36} />,
+    features: ['Bug fixes and speed work', 'SEO and security checks', 'Shopify sections with Liquid', 'AI features for your current site']
   }];
   return <div className="container mx-auto px-6" id="services" ref={sectionRef}>
       <motion.div className="max-w-6xl mx-auto" initial="hidden" whileInView="visible" viewport={{
@@ -88,11 +83,11 @@ const Services: React.FC<ServicesProps> = ({ setActiveSection }) => {
           </h2>
           <div className="w-20 h-1 bg-cyan-400"></div>
           <p className="mt-4 text-gray-300 max-w-2xl">
-            I offer a range of services to help businesses and individuals bring
-            their digital ideas to life.
+            I keep my work focused. These are the two things I can help you
+            with right now.
           </p>
         </motion.div>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 relative">
           <motion.div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-cyan-400/20 rounded-full blur-3xl opacity-50 z-0" animate={{
           scale: [1, 1.2, 1],
           opacity: [0.3, 0.5, 0.3]
@@ -147,12 +142,11 @@ const Services: React.FC<ServicesProps> = ({ setActiveSection }) => {
           delay: 3
         }} />
           <h3 className="text-2xl font-bold mb-4 relative z-10">
-            Need a custom solution?
+            Have something in mind?
           </h3>
           <p className="text-gray-300 mb-8 max-w-2xl mx-auto relative z-10">
-            I'm always open to discussing new projects and ideas. If you have a
-            specific requirement or need a custom solution, let's talk about how
-            we can work together.
+            Tell me what you are trying to do. I will reply with a clear next
+            step and a fair price for a small first project.
           </p>
           <Magnetic>
             <motion.button className="px-8 py-3 bg-cyan-500 text-black font-medium rounded-full hover:bg-cyan-400 transition-colors relative z-10 mx-auto" whileHover={{
@@ -165,7 +159,7 @@ const Services: React.FC<ServicesProps> = ({ setActiveSection }) => {
               behavior: 'smooth'
             });
           }}>
-              Get in Touch
+              Start a Project
             </motion.button>
           </Magnetic>
         </motion.div>

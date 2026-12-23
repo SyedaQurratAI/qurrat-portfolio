@@ -124,7 +124,7 @@ const Contact: React.FC<ContactProps> = ({ setActiveSection }) => {
     {
       icon: <MapPinIcon className="text-cyan-400" size={24} />,
       title: "Location",
-      value: "Pakistan, Karachi",
+      value: "Karachi, Pakistan",
       link: "#",
     },
   ];
@@ -144,8 +144,7 @@ const Contact: React.FC<ContactProps> = ({ setActiveSection }) => {
           </h2>
           <div className="w-20 h-1 bg-cyan-400"></div>
           <p className="mt-4 text-gray-300 max-w-2xl">
-            Have a project in mind or want to collaborate? Feel free to reach
-            out and I'll get back to you as soon as possible.
+            Tell me what you need. I will reply with a clear next step.
           </p>
         </motion.div>
 
@@ -257,7 +256,7 @@ const Contact: React.FC<ContactProps> = ({ setActiveSection }) => {
                   onChange={handleChange}
                   required
                   className="w-full px-4 py-3 bg-gray-800/50 border border-gray-700 rounded-lg focus:ring-2 focus:ring-cyan-400"
-                  placeholder="Project Inquiry"
+                  placeholder="New project"
                 />
               </div>
 
@@ -276,7 +275,7 @@ const Contact: React.FC<ContactProps> = ({ setActiveSection }) => {
                   required
                   rows={5}
                   className="w-full px-4 py-3 bg-gray-800/50 border border-gray-700 rounded-lg focus:ring-2 focus:ring-cyan-400 resize-none"
-                  placeholder="I'd like to discuss a project..."
+                  placeholder="Tell me about your project"
                 ></textarea>
               </div>
 

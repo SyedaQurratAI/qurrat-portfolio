@@ -70,8 +70,8 @@ const Projects: React.FC<ProjectsProps> = ({ setActiveSection }) => {
             </h2>
             <div className="w-20 h-1 bg-cyan-400"></div>
             <p className="mt-8 text-gray-400 max-w-2xl text-lg">
-              Explore my latest work across AI solutions, web applications, and UI/UX experiments. 
-              Each project is built with performance and user experience in mind.
+              Here is the work I am most proud of. It includes live client
+              work and AI tools I built to solve real problems.
             </p>
           </motion.div>
 

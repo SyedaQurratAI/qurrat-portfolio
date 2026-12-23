@@ -53,38 +53,36 @@ const Skills: React.FC<SkillsProps> = ({ setActiveSection }) => {
   // Optimized Skill Categories
   const skillCategories = [
     {
-      title: 'Frontend & UI',
-      skills: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Shadcn UI', 'HTML5/CSS3']
+      title: 'Frontend and UI',
+      skills: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Shopify Liquid', 'HTML and CSS']
     },
     {
-      title: 'Creative Development',
+      title: 'AI and Agents',
+      skills: ['Claude API', 'MCP', 'Python', 'Qdrant', 'RAG', 'OpenAI SDK']
+    },
+    {
+      title: 'Backend and Data',
+      skills: ['FastAPI', 'Node.js', 'MongoDB', 'Cloud Firestore', 'PostgreSQL', 'REST APIs']
+    },
+    {
+      title: 'Creative Work',
       skills: ['GSAP', 'Three.js', 'Framer Motion', 'Canvas API']
     },
     {
-      title: 'Backend & APIs',
-      skills: ['Python', 'FastAPI', 'Node.js', 'Stripe API', 'RESTful APIs']
+      title: 'Tools and Cloud',
+      skills: ['Git and GitHub', 'Vercel', 'Docker', 'Claude Code']
     },
     {
-      title: 'AI & LLM Ecosystem',
-      // Yahan aapke CLI aur Models ka zikr hai
-      skills: ['OpenAI SDK', 'Gemini / Qwen', 'Claude API', 'LangChain', 'Streamlit']
-    },
-    {
-      title: 'DevOps & Cloud',
-      // Beginner level ko "Learning" ya direct skills se show kiya hai
-      skills: ['Docker', 'Kubernetes (Basics)', 'Git/GitHub', 'Vercel/Netlify']
-    },
-    {
-      title: 'Databases',
-      skills: ['Sanity', 'MongoDB', 'Firebase', 'PostgreSQL']
+      title: 'Training and Proof',
+      skills: ['Anthropic MCP', 'GIAIC', 'Panaversity', 'Open Source', 'Kaggle', 'UniAthena']
     }
   ];
 
   const processSteps = [
-    { title: 'Research', icon: <Search size={24} />, desc: 'Market analysis & tech stack selection' },
-    { title: 'Design', icon: <PenTool size={24} />, desc: 'System architecture & UI/UX prototyping' },
-    { title: 'Development', icon: <Code2 size={24} />, desc: 'Clean, scalable & efficient coding' },
-    { title: 'Deployment', icon: <Rocket size={24} />, desc: 'Dockerizing & Cloud shipping' }
+    { title: 'Research', icon: <Search size={24} />, desc: 'We talk about your goal first' },
+    { title: 'Design', icon: <PenTool size={24} />, desc: 'I plan the simplest good solution' },
+    { title: 'Development', icon: <Code2 size={24} />, desc: 'I build it in small clear steps' },
+    { title: 'Deployment', icon: <Rocket size={24} />, desc: 'I launch it and check it with you' }
   ];
 
   return (

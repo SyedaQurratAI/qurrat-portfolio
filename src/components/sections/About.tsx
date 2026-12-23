@@ -98,30 +98,29 @@ const About: React.FC<AboutProps> = ({ setActiveSection }) => {
         </motion.div>
         <motion.div className="space-y-6" variants={itemVariants}>
           <h3 className="text-2xl md:text-3xl font-bold text-cyan-400">
-            Captivating Stories Birth Magnificent Designs
+            I like building things people actually use
           </h3>
           <p className="text-gray-300 leading-relaxed">
-            As a passionate Fullstack Developer with a deep curiosity for AI,
-            I blend technical expertise with creative problem-solving to build
-            innovative digital experiences. My journey in tech began with a
-            fascination for how code can transform ideas into reality.
+            I am Syeda Qurrat ul Ain, an AI Agent Developer and Full Stack
+            Engineer from Karachi. My work sits between AI and real business
+            needs. I build agents, automation and web apps that solve clear
+            problems.
           </p>
           <p className="text-gray-300 leading-relaxed">
-            I specialize in creating responsive, user-friendly applications
-            using modern technologies. With every project, I aim to balance
-            aesthetic appeal with functional efficiency, ensuring that the end
-            product not only looks great but also delivers exceptional
-            performance.
+            I have worked on a live beauty marketplace, a Shopify store for a
+            paying client and AI tools for monitoring, proposals and chat. I
+            care about clean code, honest timelines and work that is easy to
+            maintain.
           </p>
           <p className="text-gray-300 leading-relaxed">
-            When I'm not coding, you'll find me exploring the latest
-            developments in AI, contributing to open-source projects, or
-            sharing my knowledge with the developer community.
+            Outside client work, I keep learning through GIAIC and Panaversity,
+            and I contribute to open source. Two of my pull requests were
+            merged in the Google Labs design.md project.
           </p>
           <Magnetic>
             <motion.a
               href="images/Syeda_Qurrat-ul-Ain_CV.pdf" 
-              download="Syeda_Qurrat_CV(2).pdf" 
+              download="SyedaQurratCV.pdf" 
               className="px-6 py-3 bg-gray-800 border border-cyan-400 text-cyan-400 font-medium rounded-full hover:bg-cyan-400/10 transition-colors mt-4 inline-block"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}

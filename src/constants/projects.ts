@@ -1,4 +1,4 @@
-export const CATEGORIES = ['All', 'Web Apps', 'AI Solutions', 'UI/UX Clones', 'CLI Tools'] as const;
+export const CATEGORIES = ['All', 'Client Work', 'AI Solutions', 'Web Apps'] as const;
 
 export type Category = (typeof CATEGORIES)[number];
 
